@@ -1,0 +1,24 @@
+# Bağımlılıklar
+node_modules/
+
+# Derleme çıktıları
+dist/
+build/
+*.tsbuildinfo
+
+# İndirilen belgeler (gib_save_document_to_disk çıktısı — mali veri içerir)
+*.zip
+
+# Loglar
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Claude Code yerel ayarları (kişiye özel)
+.claude/settings.local.json
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.idea/
+*.swp

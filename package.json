@@ -1,0 +1,37 @@
+{
+  "name": "gib-fatura-mcp",
+  "version": "1.0.0",
+  "description": "GİB e-Arşiv (e-Fatura, e-Müstahsil Makbuzu, e-SMM) MCP sunucusu — mlevent/fatura PHP paketinin TypeScript portu.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "smoke": "tsx test/smoke-test.ts",
+    "test:model": "tsx test/model-test.ts",
+    "test:e2e": "tsx test/e2e-test-portal.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gib",
+    "earsiv",
+    "e-fatura",
+    "e-arsiv",
+    "e-smm",
+    "e-mustahsil",
+    "turkey",
+    "invoice"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bevren/gib-fatura-mcp.git"
+  },
+  "author": "Batuhan Evren",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.0.0-beta.4",
+    "tsx": "^4.23.1",
+    "zod": "^4.4.3"
+  }
+}
